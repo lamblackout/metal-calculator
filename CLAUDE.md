@@ -96,4 +96,4 @@ const result = calculateMetal({ metalType: 'armature_a3', size: 12, weight: 1 },
 
 ## Related Project
 
-`c:\Users\Skylake\msgnn-calculator\` — MSG Закупки frontend that uses this calculator library. Changes here may need syncing there.
+`../msgnn-calculator/` — MSG Закупки frontend that uses this calculator library. Changes here may need syncing there.
